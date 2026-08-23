@@ -1,0 +1,775 @@
+test,n,t
+"AEAD encrypt, fixed vs random key",3333,-0.8453
+"AEAD encrypt, fixed vs random key",6666,-0.7453
+"AEAD encrypt, fixed vs random key",9999,-0.5166
+"AEAD encrypt, fixed vs random key",13332,-0.8943
+"AEAD encrypt, fixed vs random key",16665,-0.2791
+"AEAD encrypt, fixed vs random key",19998,-0.5829
+"AEAD encrypt, fixed vs random key",23331,-0.3394
+"AEAD encrypt, fixed vs random key",26664,-0.4079
+"AEAD encrypt, fixed vs random key",29997,-0.1893
+"AEAD encrypt, fixed vs random key",33330,0.3253
+"AEAD encrypt, fixed vs random key",36663,0.2299
+"AEAD encrypt, fixed vs random key",39996,0.0578
+"AEAD encrypt, fixed vs random key",43329,0.4124
+"AEAD encrypt, fixed vs random key",46662,0.6272
+"AEAD encrypt, fixed vs random key",49995,0.7278
+"AEAD encrypt, fixed vs random key",53328,0.8980
+"AEAD encrypt, fixed vs random key",56661,1.1078
+"AEAD encrypt, fixed vs random key",59994,0.7179
+"AEAD encrypt, fixed vs random key",63327,0.7917
+"AEAD encrypt, fixed vs random key",66660,0.8191
+"AEAD encrypt, fixed vs random key",69993,0.9624
+"AEAD encrypt, fixed vs random key",73326,0.9343
+"AEAD encrypt, fixed vs random key",76659,0.9852
+"AEAD encrypt, fixed vs random key",79992,1.0970
+"AEAD encrypt, fixed vs random key",83325,1.1609
+"AEAD encrypt, fixed vs random key",86658,1.4315
+"AEAD encrypt, fixed vs random key",89991,1.5840
+"AEAD encrypt, fixed vs random key",93324,2.5978
+"AEAD encrypt, fixed vs random key",96657,1.1215
+"AEAD encrypt, fixed vs random key",99990,1.2773
+"AEAD encrypt, fixed vs random key",103323,1.2161
+"AEAD encrypt, fixed vs random key",106656,1.1652
+"AEAD encrypt, fixed vs random key",109989,1.1581
+"AEAD encrypt, fixed vs random key",113322,1.0835
+"AEAD encrypt, fixed vs random key",116655,0.9393
+"AEAD encrypt, fixed vs random key",119988,0.9409
+"AEAD encrypt, fixed vs random key",123321,1.2035
+"AEAD encrypt, fixed vs random key",126654,0.9798
+"AEAD encrypt, fixed vs random key",129987,0.9403
+"AEAD encrypt, fixed vs random key",133320,0.9315
+"AEAD encrypt, fixed vs random key",136653,1.4735
+"AEAD encrypt, fixed vs random key",139986,1.0495
+"AEAD encrypt, fixed vs random key",143319,1.1559
+"AEAD encrypt, fixed vs random key",146652,1.1559
+"AEAD encrypt, fixed vs random key",149985,1.9402
+"AEAD encrypt, fixed vs random key",153318,1.5076
+"AEAD encrypt, fixed vs random key",156651,1.5302
+"AEAD encrypt, fixed vs random key",159984,1.6583
+"AEAD encrypt, fixed vs random key",163317,2.4243
+"AEAD encrypt, fixed vs random key",166650,1.7563
+"AEAD encrypt, fixed vs random key",169983,1.3915
+"AEAD encrypt, fixed vs random key",173316,1.2130
+"AEAD encrypt, fixed vs random key",176649,1.3198
+"AEAD encrypt, fixed vs random key",179982,0.7452
+"AEAD encrypt, fixed vs random key",183315,0.6711
+"AEAD encrypt, fixed vs random key",186648,0.5626
+"AEAD encrypt, fixed vs random key",189981,0.5844
+"AEAD encrypt, fixed vs random key",193314,0.7339
+"AEAD encrypt, fixed vs random key",196647,0.7290
+"AEAD encrypt, fixed vs random key",199980,0.7702
+"AEAD decrypt, fixed vs random key",3333,-1.1375
+"AEAD decrypt, fixed vs random key",6666,-0.1903
+"AEAD decrypt, fixed vs random key",9999,-1.3444
+"AEAD decrypt, fixed vs random key",13332,-1.0706
+"AEAD decrypt, fixed vs random key",16665,-0.3260
+"AEAD decrypt, fixed vs random key",19998,-0.2227
+"AEAD decrypt, fixed vs random key",23331,-0.0080
+"AEAD decrypt, fixed vs random key",26664,-0.3650
+"AEAD decrypt, fixed vs random key",29997,-0.0320
+"AEAD decrypt, fixed vs random key",33330,-0.3850
+"AEAD decrypt, fixed vs random key",36663,-0.8582
+"AEAD decrypt, fixed vs random key",39996,-0.6663
+"AEAD decrypt, fixed vs random key",43329,-0.3074
+"AEAD decrypt, fixed vs random key",46662,-0.3297
+"AEAD decrypt, fixed vs random key",49995,-0.3036
+"AEAD decrypt, fixed vs random key",53328,-0.3473
+"AEAD decrypt, fixed vs random key",56661,-0.4681
+"AEAD decrypt, fixed vs random key",59994,-0.1660
+"AEAD decrypt, fixed vs random key",63327,-0.2314
+"AEAD decrypt, fixed vs random key",66660,-0.1245
+"AEAD decrypt, fixed vs random key",69993,-0.0331
+"AEAD decrypt, fixed vs random key",73326,0.0266
+"AEAD decrypt, fixed vs random key",76659,0.1727
+"AEAD decrypt, fixed vs random key",79992,0.2115
+"AEAD decrypt, fixed vs random key",83325,0.2995
+"AEAD decrypt, fixed vs random key",86658,0.5358
+"AEAD decrypt, fixed vs random key",89991,0.2888
+"AEAD decrypt, fixed vs random key",93324,0.2104
+"AEAD decrypt, fixed vs random key",96657,0.2406
+"AEAD decrypt, fixed vs random key",99990,0.4286
+"AEAD decrypt, fixed vs random key",103323,0.3371
+"AEAD decrypt, fixed vs random key",106656,0.1517
+"AEAD decrypt, fixed vs random key",109989,-0.0005
+"AEAD decrypt, fixed vs random key",113322,0.1003
+"AEAD decrypt, fixed vs random key",116655,0.1187
+"AEAD decrypt, fixed vs random key",119988,0.1388
+"AEAD decrypt, fixed vs random key",123321,0.0762
+"AEAD decrypt, fixed vs random key",126654,-0.2388
+"AEAD decrypt, fixed vs random key",129987,-0.2240
+"AEAD decrypt, fixed vs random key",133320,-0.1586
+"AEAD decrypt, fixed vs random key",136653,-0.2094
+"AEAD decrypt, fixed vs random key",139986,-0.1550
+"AEAD decrypt, fixed vs random key",143319,-0.1039
+"AEAD decrypt, fixed vs random key",146652,-0.1625
+"AEAD decrypt, fixed vs random key",149985,-0.1864
+"AEAD decrypt, fixed vs random key",153318,-0.1924
+"AEAD decrypt, fixed vs random key",156651,0.1494
+"AEAD decrypt, fixed vs random key",159984,0.3598
+"AEAD decrypt, fixed vs random key",163317,1.2945
+"AEAD decrypt, fixed vs random key",166650,0.2044
+"AEAD decrypt, fixed vs random key",169983,0.1717
+"AEAD decrypt, fixed vs random key",173316,0.3046
+"AEAD decrypt, fixed vs random key",176649,0.0879
+"AEAD decrypt, fixed vs random key",179982,0.2097
+"AEAD decrypt, fixed vs random key",183315,0.0284
+"AEAD decrypt, fixed vs random key",186648,0.0127
+"AEAD decrypt, fixed vs random key",189981,0.1263
+"AEAD decrypt, fixed vs random key",193314,0.2796
+"AEAD decrypt, fixed vs random key",196647,0.0438
+"AEAD decrypt, fixed vs random key",199980,0.0633
+"AEAD decrypt, accept vs reject",3333,30.4925
+"AEAD decrypt, accept vs reject",6666,42.0297
+"AEAD decrypt, accept vs reject",9999,53.8588
+"AEAD decrypt, accept vs reject",13332,63.8293
+"AEAD decrypt, accept vs reject",16665,71.0982
+"AEAD decrypt, accept vs reject",19998,79.5809
+"AEAD decrypt, accept vs reject",23331,86.0789
+"AEAD decrypt, accept vs reject",26664,93.2813
+"AEAD decrypt, accept vs reject",29997,100.3741
+"AEAD decrypt, accept vs reject",33330,107.1220
+"AEAD decrypt, accept vs reject",36663,112.6035
+"AEAD decrypt, accept vs reject",39996,117.7933
+"AEAD decrypt, accept vs reject",43329,123.6082
+"AEAD decrypt, accept vs reject",46662,128.4418
+"AEAD decrypt, accept vs reject",49995,133.2278
+"AEAD decrypt, accept vs reject",53328,138.2831
+"AEAD decrypt, accept vs reject",56661,140.7377
+"AEAD decrypt, accept vs reject",59994,145.0176
+"AEAD decrypt, accept vs reject",63327,148.9301
+"AEAD decrypt, accept vs reject",66660,153.3852
+"AEAD decrypt, accept vs reject",69993,158.4813
+"AEAD decrypt, accept vs reject",73326,162.8875
+"AEAD decrypt, accept vs reject",76659,165.5309
+"AEAD decrypt, accept vs reject",79992,169.3836
+"AEAD decrypt, accept vs reject",83325,170.1970
+"AEAD decrypt, accept vs reject",86658,173.8709
+"AEAD decrypt, accept vs reject",89991,176.6445
+"AEAD decrypt, accept vs reject",93324,180.5845
+"AEAD decrypt, accept vs reject",96657,184.1629
+"AEAD decrypt, accept vs reject",99990,188.0454
+"AEAD decrypt, accept vs reject",103323,191.6074
+"AEAD decrypt, accept vs reject",106656,192.2490
+"AEAD decrypt, accept vs reject",109989,195.3676
+"AEAD decrypt, accept vs reject",113322,198.4269
+"AEAD decrypt, accept vs reject",116655,201.7543
+"AEAD decrypt, accept vs reject",119988,205.0293
+"AEAD decrypt, accept vs reject",123321,206.3813
+"AEAD decrypt, accept vs reject",126654,209.1867
+"AEAD decrypt, accept vs reject",129987,212.3332
+"AEAD decrypt, accept vs reject",133320,215.2109
+"AEAD decrypt, accept vs reject",136653,217.1700
+"AEAD decrypt, accept vs reject",139986,218.4311
+"AEAD decrypt, accept vs reject",143319,220.4317
+"AEAD decrypt, accept vs reject",146652,221.1085
+"AEAD decrypt, accept vs reject",149985,224.0288
+"AEAD decrypt, accept vs reject",153318,216.4553
+"AEAD decrypt, accept vs reject",156651,219.4148
+"AEAD decrypt, accept vs reject",159984,222.1106
+"AEAD decrypt, accept vs reject",163317,225.3489
+"AEAD decrypt, accept vs reject",166650,228.2907
+"AEAD decrypt, accept vs reject",169983,227.7273
+"AEAD decrypt, accept vs reject",173316,229.2295
+"AEAD decrypt, accept vs reject",176649,232.0021
+"AEAD decrypt, accept vs reject",179982,234.7052
+"AEAD decrypt, accept vs reject",183315,237.4733
+"AEAD decrypt, accept vs reject",186648,240.0379
+"AEAD decrypt, accept vs reject",189981,242.5358
+"AEAD decrypt, accept vs reject",193314,244.1965
+"AEAD decrypt, accept vs reject",196647,246.6304
+"AEAD decrypt, accept vs reject",199980,248.9896
+"Validate, two valid public keys",6,-0.7060
+"Validate, two valid public keys",12,-1.0944
+"Validate, two valid public keys",18,-0.5370
+"Validate, two valid public keys",24,-0.8435
+"Validate, two valid public keys",30,-0.5185
+"Validate, two valid public keys",36,-0.3716
+"Validate, two valid public keys",42,-0.4179
+"Validate, two valid public keys",48,-0.3139
+"Validate, two valid public keys",54,0.0021
+"Validate, two valid public keys",60,-0.3103
+"Validate, two valid public keys",66,-0.7768
+"Validate, two valid public keys",72,-0.8758
+"Validate, two valid public keys",78,-0.5966
+"Validate, two valid public keys",84,0.0087
+"Validate, two valid public keys",90,0.5007
+"Validate, two valid public keys",96,0.3049
+"Validate, two valid public keys",102,0.2719
+"Validate, two valid public keys",108,0.2350
+"Validate, two valid public keys",114,0.1149
+"Validate, two valid public keys",120,0.2125
+"Validate, two valid public keys",126,0.6282
+"Validate, two valid public keys",132,0.6490
+"Validate, two valid public keys",138,0.8944
+"Validate, two valid public keys",144,0.7747
+"Validate, two valid public keys",150,0.6325
+"Validate, two valid public keys",156,0.4987
+"Validate, two valid public keys",162,-0.1711
+"Validate, two valid public keys",168,-0.2921
+"Validate, two valid public keys",174,-0.0743
+"Validate, two valid public keys",180,-0.0266
+"Validate, two valid public keys",186,0.0196
+"Validate, two valid public keys",192,0.1014
+"Validate, two valid public keys",198,0.0403
+"Validate, two valid public keys",204,0.1907
+"Validate, two valid public keys",210,0.3186
+"Validate, two valid public keys",216,0.6168
+"Validate, two valid public keys",222,0.7732
+"Validate, two valid public keys",228,0.3514
+"Validate, two valid public keys",234,0.3733
+"Validate, two valid public keys",240,0.2425
+"Validate, two valid public keys",246,0.1269
+"Validate, two valid public keys",252,-0.0145
+"Validate, two valid public keys",258,-0.1569
+"Validate, two valid public keys",264,-0.1088
+"Validate, two valid public keys",270,-0.0074
+"Validate, two valid public keys",276,-0.0293
+"Validate, two valid public keys",282,0.0635
+"Validate, two valid public keys",288,0.3132
+"Validate, two valid public keys",294,0.4478
+"Validate, two valid public keys",300,0.8753
+"Validate, two valid public keys",306,0.9401
+"Validate, two valid public keys",312,0.6302
+"Validate, two valid public keys",318,1.1041
+"Validate, two valid public keys",324,0.9791
+"Validate, two valid public keys",330,0.8185
+"Validate, two valid public keys",336,0.7969
+"Validate, two valid public keys",342,0.1825
+"Validate, two valid public keys",348,0.2424
+"Validate, two valid public keys",354,0.4155
+"Validate, two valid public keys",360,0.3072
+"Validate, two valid public keys",366,0.2258
+"Validate, two valid public keys",372,0.2033
+"Validate, two valid public keys",378,0.1087
+"Validate, two valid public keys",384,0.0308
+"Validate, two valid public keys",390,-0.0125
+"Validate, two valid public keys",396,-0.0702
+"group action, fixed vs random key",6,4.0091
+"group action, fixed vs random key",12,2.0274
+"group action, fixed vs random key",18,3.2591
+"group action, fixed vs random key",24,2.9746
+"group action, fixed vs random key",30,2.6901
+"group action, fixed vs random key",36,3.0299
+"group action, fixed vs random key",42,3.5215
+"group action, fixed vs random key",48,3.5043
+"group action, fixed vs random key",54,3.8475
+"group action, fixed vs random key",60,4.1798
+"group action, fixed vs random key",66,4.3586
+"group action, fixed vs random key",72,4.6736
+"group action, fixed vs random key",78,4.9722
+"group action, fixed vs random key",84,5.1540
+"group action, fixed vs random key",90,5.3771
+"group action, fixed vs random key",96,5.8338
+"group action, fixed vs random key",102,5.3855
+"group action, fixed vs random key",108,5.5025
+"group action, fixed vs random key",114,5.6937
+"group action, fixed vs random key",120,6.0436
+"group action, fixed vs random key",126,6.3328
+"group action, fixed vs random key",132,6.5610
+"group action, fixed vs random key",138,6.5075
+"group action, fixed vs random key",144,6.8312
+"group action, fixed vs random key",150,6.7717
+"group action, fixed vs random key",156,6.6604
+"group action, fixed vs random key",162,6.6616
+"group action, fixed vs random key",168,6.7902
+"group action, fixed vs random key",174,7.1903
+"group action, fixed vs random key",180,7.3675
+"group action, fixed vs random key",186,7.6718
+"group action, fixed vs random key",192,7.9425
+"group action, fixed vs random key",198,7.6814
+"group action, fixed vs random key",204,7.6329
+"group action, fixed vs random key",210,7.5964
+"group action, fixed vs random key",216,7.8656
+"group action, fixed vs random key",222,7.9932
+"group action, fixed vs random key",228,8.2066
+"group action, fixed vs random key",234,8.2511
+"group action, fixed vs random key",240,8.5598
+"group action, fixed vs random key",246,8.5409
+"group action, fixed vs random key",252,8.6052
+"group action, fixed vs random key",258,8.7396
+"group action, fixed vs random key",264,8.9300
+"group action, fixed vs random key",270,9.1114
+"group action, fixed vs random key",276,9.3168
+"group action, fixed vs random key",282,9.6669
+"group action, fixed vs random key",288,9.4750
+"group action, fixed vs random key",294,9.5773
+"group action, fixed vs random key",300,9.7027
+"group action, fixed vs random key",306,9.8747
+"group action, fixed vs random key",312,10.1127
+"group action, fixed vs random key",318,10.5021
+"group action, fixed vs random key",324,10.5693
+"group action, fixed vs random key",330,10.8374
+"group action, fixed vs random key",336,10.8703
+"group action, fixed vs random key",342,11.0535
+"group action, fixed vs random key",348,11.1769
+"group action, fixed vs random key",354,11.1716
+"group action, fixed vs random key",360,10.9404
+"group action, fixed vs random key",366,10.6089
+"group action, fixed vs random key",372,10.6752
+"group action, fixed vs random key",378,10.9801
+"group action, fixed vs random key",384,11.0348
+"group action, fixed vs random key",390,11.2261
+"group action, fixed vs random key",396,11.3458
+"  same key in both classes",3,1.4637
+"  same key in both classes",6,-0.2186
+"  same key in both classes",9,0.0064
+"  same key in both classes",12,0.1673
+"  same key in both classes",15,-0.1498
+"  same key in both classes",18,-0.6042
+"  same key in both classes",21,-0.0270
+"  same key in both classes",24,-0.4448
+"  same key in both classes",27,-0.7883
+"  same key in both classes",30,-0.7832
+"  same key in both classes",33,-0.8147
+"  same key in both classes",36,-0.3212
+"  same key in both classes",39,-0.4006
+"  same key in both classes",42,-0.5655
+"  same key in both classes",45,-0.9055
+"  same key in both classes",48,-0.6148
+"  same key in both classes",51,-0.4919
+"  same key in both classes",54,-0.4927
+"  same key in both classes",57,-0.2871
+"  same key in both classes",60,-0.1974
+"  same key in both classes",63,-0.4547
+"  same key in both classes",66,-0.4542
+"  same key in both classes",69,-0.3509
+"  same key in both classes",72,-0.1415
+"  same key in both classes",75,-0.8031
+"  same key in both classes",78,-0.8904
+"  same key in both classes",81,-0.7616
+"  same key in both classes",84,-0.6935
+"  same key in both classes",87,-0.5192
+"  same key in both classes",90,-0.9573
+"  same key in both classes",93,-1.0339
+"  same key in both classes",96,-1.1359
+"  same key in both classes",99,-0.7947
+"  same key in both classes",102,-0.9489
+"  same key in both classes",105,-0.7923
+"  same key in both classes",108,-0.8153
+"  same key in both classes",111,-0.7736
+"  same key in both classes",114,-0.8382
+"  same key in both classes",117,-1.1447
+"  same key in both classes",120,-1.3306
+"  same key in both classes",123,-1.3227
+"  same key in both classes",126,-1.2622
+"  same key in both classes",129,-1.2040
+"  same key in both classes",132,-1.1354
+"  same key in both classes",135,-1.1765
+"  same key in both classes",138,-0.9795
+"  same key in both classes",141,-1.0133
+"  same key in both classes",144,-0.9011
+"  same key in both classes",147,-0.8665
+"  same key in both classes",150,-0.8236
+"  same key in both classes",153,-1.0811
+"  same key in both classes",156,-1.1496
+"  same key in both classes",159,-1.0462
+"  same key in both classes",162,-0.7178
+"  same key in both classes",165,-0.8473
+"  same key in both classes",168,-1.1672
+"  same key in both classes",171,-1.0999
+"  same key in both classes",174,-0.9476
+"  same key in both classes",177,-1.0195
+"  same key in both classes",180,-1.2557
+"  same key in both classes",183,-1.3171
+"  same key in both classes",186,-1.4213
+"  same key in both classes",189,-1.4856
+"  same key in both classes",192,-1.4135
+"  same key in both classes",195,-1.3167
+"  same key in both classes",198,-1.3177
+"  one-norm 180 vs 180",3,0.9023
+"  one-norm 180 vs 180",6,1.2309
+"  one-norm 180 vs 180",9,-0.2480
+"  one-norm 180 vs 180",12,-0.2922
+"  one-norm 180 vs 180",15,-0.3194
+"  one-norm 180 vs 180",18,-0.8477
+"  one-norm 180 vs 180",21,-0.3729
+"  one-norm 180 vs 180",24,-1.0647
+"  one-norm 180 vs 180",27,-1.6324
+"  one-norm 180 vs 180",30,-1.7289
+"  one-norm 180 vs 180",33,-2.1339
+"  one-norm 180 vs 180",36,-2.1651
+"  one-norm 180 vs 180",39,-2.2761
+"  one-norm 180 vs 180",42,-2.2382
+"  one-norm 180 vs 180",45,-2.0344
+"  one-norm 180 vs 180",48,-2.0895
+"  one-norm 180 vs 180",51,-2.1574
+"  one-norm 180 vs 180",54,-2.5008
+"  one-norm 180 vs 180",57,-2.5650
+"  one-norm 180 vs 180",60,-1.3161
+"  one-norm 180 vs 180",63,-0.6510
+"  one-norm 180 vs 180",66,-0.7444
+"  one-norm 180 vs 180",69,-0.8786
+"  one-norm 180 vs 180",72,-0.8623
+"  one-norm 180 vs 180",75,-0.8251
+"  one-norm 180 vs 180",78,-0.9366
+"  one-norm 180 vs 180",81,-1.0097
+"  one-norm 180 vs 180",84,-1.1146
+"  one-norm 180 vs 180",87,-1.2574
+"  one-norm 180 vs 180",90,-1.3322
+"  one-norm 180 vs 180",93,-1.3090
+"  one-norm 180 vs 180",96,-1.4541
+"  one-norm 180 vs 180",99,-1.5107
+"  one-norm 180 vs 180",102,-1.5618
+"  one-norm 180 vs 180",105,-1.7125
+"  one-norm 180 vs 180",108,-1.7882
+"  one-norm 180 vs 180",111,-1.8075
+"  one-norm 180 vs 180",114,-2.0276
+"  one-norm 180 vs 180",117,-2.0772
+"  one-norm 180 vs 180",120,-2.1500
+"  one-norm 180 vs 180",123,-1.7641
+"  one-norm 180 vs 180",126,-1.5981
+"  one-norm 180 vs 180",129,-1.4775
+"  one-norm 180 vs 180",132,-1.5829
+"  one-norm 180 vs 180",135,-1.6288
+"  one-norm 180 vs 180",138,-1.6700
+"  one-norm 180 vs 180",141,-1.8835
+"  one-norm 180 vs 180",144,-2.0061
+"  one-norm 180 vs 180",147,-2.1628
+"  one-norm 180 vs 180",150,-2.0481
+"  one-norm 180 vs 180",153,-2.1292
+"  one-norm 180 vs 180",156,-2.1314
+"  one-norm 180 vs 180",159,-2.2088
+"  one-norm 180 vs 180",162,-2.1150
+"  one-norm 180 vs 180",165,-2.0500
+"  one-norm 180 vs 180",168,-1.9231
+"  one-norm 180 vs 180",171,-1.7891
+"  one-norm 180 vs 180",174,-1.4499
+"  one-norm 180 vs 180",177,-1.4554
+"  one-norm 180 vs 180",180,-1.4324
+"  one-norm 180 vs 180",183,-1.2311
+"  one-norm 180 vs 180",186,-1.1250
+"  one-norm 180 vs 180",189,-0.9066
+"  one-norm 180 vs 180",192,-0.9303
+"  one-norm 180 vs 180",195,-0.9645
+"  one-norm 180 vs 180",198,-0.8238
+"  one-norm 180 vs 182",3,-1.9758
+"  one-norm 180 vs 182",6,-2.5947
+"  one-norm 180 vs 182",9,-3.1521
+"  one-norm 180 vs 182",12,-0.7696
+"  one-norm 180 vs 182",15,-1.1810
+"  one-norm 180 vs 182",18,-1.5753
+"  one-norm 180 vs 182",21,-1.6165
+"  one-norm 180 vs 182",24,-1.7301
+"  one-norm 180 vs 182",27,-1.9265
+"  one-norm 180 vs 182",30,-2.4239
+"  one-norm 180 vs 182",33,-2.9437
+"  one-norm 180 vs 182",36,-3.3217
+"  one-norm 180 vs 182",39,-3.3459
+"  one-norm 180 vs 182",42,-2.3347
+"  one-norm 180 vs 182",45,-2.1771
+"  one-norm 180 vs 182",48,-2.2859
+"  one-norm 180 vs 182",51,-2.3000
+"  one-norm 180 vs 182",54,-1.9025
+"  one-norm 180 vs 182",57,-0.8740
+"  one-norm 180 vs 182",60,-1.0990
+"  one-norm 180 vs 182",63,-1.3459
+"  one-norm 180 vs 182",66,-1.2122
+"  one-norm 180 vs 182",69,-1.1494
+"  one-norm 180 vs 182",72,-0.8376
+"  one-norm 180 vs 182",75,-0.8957
+"  one-norm 180 vs 182",78,-0.9489
+"  one-norm 180 vs 182",81,-0.9738
+"  one-norm 180 vs 182",84,-1.0010
+"  one-norm 180 vs 182",87,-1.4319
+"  one-norm 180 vs 182",90,-1.4219
+"  one-norm 180 vs 182",93,-1.3737
+"  one-norm 180 vs 182",96,-1.3532
+"  one-norm 180 vs 182",99,-1.4428
+"  one-norm 180 vs 182",102,-1.4938
+"  one-norm 180 vs 182",105,-1.5024
+"  one-norm 180 vs 182",108,-1.4729
+"  one-norm 180 vs 182",111,-1.5322
+"  one-norm 180 vs 182",114,-1.6673
+"  one-norm 180 vs 182",117,-1.7084
+"  one-norm 180 vs 182",120,-1.7928
+"  one-norm 180 vs 182",123,-1.8885
+"  one-norm 180 vs 182",126,-1.9433
+"  one-norm 180 vs 182",129,-2.0375
+"  one-norm 180 vs 182",132,-2.1142
+"  one-norm 180 vs 182",135,-2.3004
+"  one-norm 180 vs 182",138,-2.4186
+"  one-norm 180 vs 182",141,-2.5533
+"  one-norm 180 vs 182",144,-2.7912
+"  one-norm 180 vs 182",147,-2.8720
+"  one-norm 180 vs 182",150,-3.0115
+"  one-norm 180 vs 182",153,-3.1898
+"  one-norm 180 vs 182",156,-3.2914
+"  one-norm 180 vs 182",159,-3.4665
+"  one-norm 180 vs 182",162,-3.6556
+"  one-norm 180 vs 182",165,-3.7635
+"  one-norm 180 vs 182",168,-3.8317
+"  one-norm 180 vs 182",171,-3.6570
+"  one-norm 180 vs 182",174,-3.6749
+"  one-norm 180 vs 182",177,-3.8129
+"  one-norm 180 vs 182",180,-3.7801
+"  one-norm 180 vs 182",183,-3.8486
+"  one-norm 180 vs 182",186,-3.9713
+"  one-norm 180 vs 182",189,-4.0592
+"  one-norm 180 vs 182",192,-4.1816
+"  one-norm 180 vs 182",195,-4.1579
+"  one-norm 180 vs 182",198,-4.1526
+"  one-norm 180 vs 185",3,-0.2487
+"  one-norm 180 vs 185",6,-2.4396
+"  one-norm 180 vs 185",9,-3.6204
+"  one-norm 180 vs 185",12,-3.3914
+"  one-norm 180 vs 185",15,-3.0690
+"  one-norm 180 vs 185",18,-3.5271
+"  one-norm 180 vs 185",21,-4.3208
+"  one-norm 180 vs 185",24,-4.7662
+"  one-norm 180 vs 185",27,-4.9656
+"  one-norm 180 vs 185",30,-4.8331
+"  one-norm 180 vs 185",33,-5.6037
+"  one-norm 180 vs 185",36,-5.7168
+"  one-norm 180 vs 185",39,-6.1189
+"  one-norm 180 vs 185",42,-6.3153
+"  one-norm 180 vs 185",45,-6.9273
+"  one-norm 180 vs 185",48,-7.3493
+"  one-norm 180 vs 185",51,-7.8074
+"  one-norm 180 vs 185",54,-8.0336
+"  one-norm 180 vs 185",57,-8.1214
+"  one-norm 180 vs 185",60,-8.0614
+"  one-norm 180 vs 185",63,-8.0125
+"  one-norm 180 vs 185",66,-8.1003
+"  one-norm 180 vs 185",69,-8.2796
+"  one-norm 180 vs 185",72,-8.6799
+"  one-norm 180 vs 185",75,-8.7867
+"  one-norm 180 vs 185",78,-8.8486
+"  one-norm 180 vs 185",81,-9.0003
+"  one-norm 180 vs 185",84,-9.1074
+"  one-norm 180 vs 185",87,-8.9482
+"  one-norm 180 vs 185",90,-9.0139
+"  one-norm 180 vs 185",93,-8.1523
+"  one-norm 180 vs 185",96,-8.4815
+"  one-norm 180 vs 185",99,-8.5285
+"  one-norm 180 vs 185",102,-8.6145
+"  one-norm 180 vs 185",105,-8.8520
+"  one-norm 180 vs 185",108,-9.1476
+"  one-norm 180 vs 185",111,-9.0785
+"  one-norm 180 vs 185",114,-9.0557
+"  one-norm 180 vs 185",117,-9.2838
+"  one-norm 180 vs 185",120,-9.5116
+"  one-norm 180 vs 185",123,-9.7063
+"  one-norm 180 vs 185",126,-9.8072
+"  one-norm 180 vs 185",129,-9.7998
+"  one-norm 180 vs 185",132,-9.7116
+"  one-norm 180 vs 185",135,-9.9168
+"  one-norm 180 vs 185",138,-10.0150
+"  one-norm 180 vs 185",141,-10.2261
+"  one-norm 180 vs 185",144,-10.3867
+"  one-norm 180 vs 185",147,-10.5749
+"  one-norm 180 vs 185",150,-10.6310
+"  one-norm 180 vs 185",153,-10.7408
+"  one-norm 180 vs 185",156,-10.8481
+"  one-norm 180 vs 185",159,-11.0056
+"  one-norm 180 vs 185",162,-11.0846
+"  one-norm 180 vs 185",165,-10.8090
+"  one-norm 180 vs 185",168,-11.0013
+"  one-norm 180 vs 185",171,-11.1652
+"  one-norm 180 vs 185",174,-11.3756
+"  one-norm 180 vs 185",177,-11.5721
+"  one-norm 180 vs 185",180,-11.5329
+"  one-norm 180 vs 185",183,-11.8309
+"  one-norm 180 vs 185",186,-12.0165
+"  one-norm 180 vs 185",189,-12.0056
+"  one-norm 180 vs 185",192,-12.1110
+"  one-norm 180 vs 185",195,-12.3203
+"  one-norm 180 vs 185",198,-12.4904
+"  one-norm 180 vs 190",3,-2.4145
+"  one-norm 180 vs 190",6,-4.1685
+"  one-norm 180 vs 190",9,-4.6467
+"  one-norm 180 vs 190",12,-5.2942
+"  one-norm 180 vs 190",15,-5.0837
+"  one-norm 180 vs 190",18,-5.7483
+"  one-norm 180 vs 190",21,-6.4672
+"  one-norm 180 vs 190",24,-6.1962
+"  one-norm 180 vs 190",27,-6.7336
+"  one-norm 180 vs 190",30,-6.9589
+"  one-norm 180 vs 190",33,-7.0592
+"  one-norm 180 vs 190",36,-7.3130
+"  one-norm 180 vs 190",39,-7.8618
+"  one-norm 180 vs 190",42,-8.1709
+"  one-norm 180 vs 190",45,-8.5551
+"  one-norm 180 vs 190",48,-8.8320
+"  one-norm 180 vs 190",51,-9.1382
+"  one-norm 180 vs 190",54,-9.5092
+"  one-norm 180 vs 190",57,-9.9899
+"  one-norm 180 vs 190",60,-10.5015
+"  one-norm 180 vs 190",63,-10.8232
+"  one-norm 180 vs 190",66,-11.0469
+"  one-norm 180 vs 190",69,-11.0950
+"  one-norm 180 vs 190",72,-11.4325
+"  one-norm 180 vs 190",75,-11.6326
+"  one-norm 180 vs 190",78,-12.0256
+"  one-norm 180 vs 190",81,-12.2279
+"  one-norm 180 vs 190",84,-12.5509
+"  one-norm 180 vs 190",87,-12.7604
+"  one-norm 180 vs 190",90,-12.9575
+"  one-norm 180 vs 190",93,-10.9572
+"  one-norm 180 vs 190",96,-11.2844
+"  one-norm 180 vs 190",99,-11.4110
+"  one-norm 180 vs 190",102,-11.5548
+"  one-norm 180 vs 190",105,-11.5803
+"  one-norm 180 vs 190",108,-11.8660
+"  one-norm 180 vs 190",111,-11.6936
+"  one-norm 180 vs 190",114,-11.9694
+"  one-norm 180 vs 190",117,-12.1882
+"  one-norm 180 vs 190",120,-12.4888
+"  one-norm 180 vs 190",123,-12.7191
+"  one-norm 180 vs 190",126,-12.8856
+"  one-norm 180 vs 190",129,-13.1049
+"  one-norm 180 vs 190",132,-13.1722
+"  one-norm 180 vs 190",135,-13.3544
+"  one-norm 180 vs 190",138,-13.3899
+"  one-norm 180 vs 190",141,-13.5474
+"  one-norm 180 vs 190",144,-13.8141
+"  one-norm 180 vs 190",147,-13.8689
+"  one-norm 180 vs 190",150,-13.9164
+"  one-norm 180 vs 190",153,-14.1880
+"  one-norm 180 vs 190",156,-14.2416
+"  one-norm 180 vs 190",159,-14.5260
+"  one-norm 180 vs 190",162,-14.7292
+"  one-norm 180 vs 190",165,-15.0159
+"  one-norm 180 vs 190",168,-15.2344
+"  one-norm 180 vs 190",171,-15.4236
+"  one-norm 180 vs 190",174,-15.5492
+"  one-norm 180 vs 190",177,-15.8421
+"  one-norm 180 vs 190",180,-16.0474
+"  one-norm 180 vs 190",183,-16.2571
+"  one-norm 180 vs 190",186,-16.3758
+"  one-norm 180 vs 190",189,-16.5947
+"  one-norm 180 vs 190",192,-16.8679
+"  one-norm 180 vs 190",195,-17.1921
+"  one-norm 180 vs 190",198,-17.4781
+"  one-norm 180 vs 200",3,-6.7305
+"  one-norm 180 vs 200",6,-5.5831
+"  one-norm 180 vs 200",9,-6.7983
+"  one-norm 180 vs 200",12,-2.3698
+"  one-norm 180 vs 200",15,-3.0332
+"  one-norm 180 vs 200",18,-3.3734
+"  one-norm 180 vs 200",21,-3.4110
+"  one-norm 180 vs 200",24,-3.8355
+"  one-norm 180 vs 200",27,-4.2725
+"  one-norm 180 vs 200",30,-4.8721
+"  one-norm 180 vs 200",33,-5.6623
+"  one-norm 180 vs 200",36,-6.3974
+"  one-norm 180 vs 200",39,-6.6964
+"  one-norm 180 vs 200",42,-6.8954
+"  one-norm 180 vs 200",45,-7.1100
+"  one-norm 180 vs 200",48,-7.6291
+"  one-norm 180 vs 200",51,-8.2254
+"  one-norm 180 vs 200",54,-8.4514
+"  one-norm 180 vs 200",57,-8.6014
+"  one-norm 180 vs 200",60,-9.0018
+"  one-norm 180 vs 200",63,-9.3762
+"  one-norm 180 vs 200",66,-9.5490
+"  one-norm 180 vs 200",69,-10.1000
+"  one-norm 180 vs 200",72,-10.3878
+"  one-norm 180 vs 200",75,-10.9869
+"  one-norm 180 vs 200",78,-11.1942
+"  one-norm 180 vs 200",81,-11.1845
+"  one-norm 180 vs 200",84,-11.2577
+"  one-norm 180 vs 200",87,-11.4703
+"  one-norm 180 vs 200",90,-11.7531
+"  one-norm 180 vs 200",93,-12.0847
+"  one-norm 180 vs 200",96,-12.4123
+"  one-norm 180 vs 200",99,-12.5901
+"  one-norm 180 vs 200",102,-12.7533
+"  one-norm 180 vs 200",105,-13.0339
+"  one-norm 180 vs 200",108,-13.3585
+"  one-norm 180 vs 200",111,-13.7773
+"  one-norm 180 vs 200",114,-13.9518
+"  one-norm 180 vs 200",117,-13.7843
+"  one-norm 180 vs 200",120,-13.9283
+"  one-norm 180 vs 200",123,-13.9924
+"  one-norm 180 vs 200",126,-14.2239
+"  one-norm 180 vs 200",129,-14.5917
+"  one-norm 180 vs 200",132,-14.9724
+"  one-norm 180 vs 200",135,-15.2241
+"  one-norm 180 vs 200",138,-15.5152
+"  one-norm 180 vs 200",141,-15.9502
+"  one-norm 180 vs 200",144,-16.3099
+"  one-norm 180 vs 200",147,-16.6089
+"  one-norm 180 vs 200",150,-16.9125
+"  one-norm 180 vs 200",153,-17.1668
+"  one-norm 180 vs 200",156,-17.1331
+"  one-norm 180 vs 200",159,-16.7241
+"  one-norm 180 vs 200",162,-16.6436
+"  one-norm 180 vs 200",165,-17.0230
+"  one-norm 180 vs 200",168,-17.2202
+"  one-norm 180 vs 200",171,-17.3824
+"  one-norm 180 vs 200",174,-17.4946
+"  one-norm 180 vs 200",177,-17.3469
+"  one-norm 180 vs 200",180,-17.3393
+"  one-norm 180 vs 200",183,-17.5821
+"  one-norm 180 vs 200",186,-17.5746
+"  one-norm 180 vs 200",189,-17.6760
+"  one-norm 180 vs 200",192,-17.8544
+"  one-norm 180 vs 200",195,-18.0516
+"  one-norm 180 vs 200",198,-18.3360
+"  one-norm 180 vs 220",3,-10.6090
+"  one-norm 180 vs 220",6,-16.8685
+"  one-norm 180 vs 220",9,-23.6439
+"  one-norm 180 vs 220",12,-26.5787
+"  one-norm 180 vs 220",15,-32.5285
+"  one-norm 180 vs 220",18,-23.5791
+"  one-norm 180 vs 220",21,-27.0659
+"  one-norm 180 vs 220",24,-28.6068
+"  one-norm 180 vs 220",27,-31.6689
+"  one-norm 180 vs 220",30,-34.5457
+"  one-norm 180 vs 220",33,-36.8756
+"  one-norm 180 vs 220",36,-38.8333
+"  one-norm 180 vs 220",39,-39.6198
+"  one-norm 180 vs 220",42,-38.3793
+"  one-norm 180 vs 220",45,-34.8260
+"  one-norm 180 vs 220",48,-36.5715
+"  one-norm 180 vs 220",51,-38.2664
+"  one-norm 180 vs 220",54,-39.2970
+"  one-norm 180 vs 220",57,-40.8666
+"  one-norm 180 vs 220",60,-41.7558
+"  one-norm 180 vs 220",63,-42.5087
+"  one-norm 180 vs 220",66,-44.1023
+"  one-norm 180 vs 220",69,-45.6645
+"  one-norm 180 vs 220",72,-46.3778
+"  one-norm 180 vs 220",75,-46.9158
+"  one-norm 180 vs 220",78,-44.8866
+"  one-norm 180 vs 220",81,-45.7614
+"  one-norm 180 vs 220",84,-44.4168
+"  one-norm 180 vs 220",87,-45.0499
+"  one-norm 180 vs 220",90,-45.3578
+"  one-norm 180 vs 220",93,-40.2135
+"  one-norm 180 vs 220",96,-41.3564
+"  one-norm 180 vs 220",99,-42.2717
+"  one-norm 180 vs 220",102,-42.3464
+"  one-norm 180 vs 220",105,-43.3012
+"  one-norm 180 vs 220",108,-42.0030
+"  one-norm 180 vs 220",111,-42.5507
+"  one-norm 180 vs 220",114,-41.5507
+"  one-norm 180 vs 220",117,-42.4683
+"  one-norm 180 vs 220",120,-42.0025
+"  one-norm 180 vs 220",123,-38.2768
+"  one-norm 180 vs 220",126,-35.4835
+"  one-norm 180 vs 220",129,-36.0439
+"  one-norm 180 vs 220",132,-36.5366
+"  one-norm 180 vs 220",135,-37.2617
+"  one-norm 180 vs 220",138,-37.6724
+"  one-norm 180 vs 220",141,-36.9563
+"  one-norm 180 vs 220",144,-37.6241
+"  one-norm 180 vs 220",147,-38.3349
+"  one-norm 180 vs 220",150,-39.0105
+"  one-norm 180 vs 220",153,-39.6643
+"  one-norm 180 vs 220",156,-40.0088
+"  one-norm 180 vs 220",159,-39.7836
+"  one-norm 180 vs 220",162,-40.2847
+"  one-norm 180 vs 220",165,-40.8798
+"  one-norm 180 vs 220",168,-41.5053
+"  one-norm 180 vs 220",171,-41.9860
+"  one-norm 180 vs 220",174,-42.4117
+"  one-norm 180 vs 220",177,-42.9934
+"  one-norm 180 vs 220",180,-43.6816
+"  one-norm 180 vs 220",183,-43.6342
+"  one-norm 180 vs 220",186,-44.2176
+"  one-norm 180 vs 220",189,-44.4009
+"  one-norm 180 vs 220",192,-44.9512
+"  one-norm 180 vs 220",195,-45.5314
+"  one-norm 180 vs 220",198,-46.0593

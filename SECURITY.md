@@ -18,6 +18,13 @@ the specific reasons.
 | Montgomery ladder | the bit length of the scalar | `make ctcheck`, part `ladder` |
 | Class group action | the whole exponent vector | `make ctcheck`, part `action` |
 
+A second, independent line of evidence comes from timing the code rather than
+reading it. `make tvla` times two classes of inputs and applies Welch's
+t-test; `make leak` measures how the running time of the group action follows
+the key. Both agree with the audit: the symmetric layer shows nothing after
+two hundred thousand measurements per class, and two keys of the group action
+are told apart from two hundred.
+
 ## The audit method
 
 `test/ct_check.c` follows the idea Adam Langley published as ctgrind. Secret
@@ -107,6 +114,50 @@ again in every session: `Resp` evaluates the action with the static secret to
 obtain z_es, and `Fin` does the same to obtain z_se. An attacker who can time
 many sessions with the same peer is timing the same static key over and over.
 
+## How many measurements does an attacker need
+
+The correlation above says the timing carries information. It does not say
+how much work recovering it takes. `make tvla` answers that with the leakage
+assessment the side channel literature uses: time two classes of inputs,
+apply Welch's t-test, and call a difference detected when |t| passes 4.5.
+The classes are interleaved at random, so a machine that slows down halfway
+through cannot masquerade as a leak.
+
+| Quantity | Two classes | n per class | t | Verdict |
+| --- | --- | --- | --- | --- |
+| AEAD encrypt | fixed against random key | 200 000 | 0.77 | no difference |
+| AEAD decrypt | fixed against random key | 200 000 | 0.06 | no difference |
+| AEAD decrypt | accept against reject | 200 000 | 249 | difference |
+| `csidh_validate` | two valid public keys | 400 | -0.12 | no difference |
+| group action | fixed against random key | 400 | 11.3 | difference |
+| group action | the same key twice | 200 | -1.4 | no difference |
+| group action | two keys, one-norm 180 each | 200 | -0.8 | no difference |
+| group action | one-norm 180 against 182 | 200 | -4.1 | no difference |
+| group action | one-norm 180 against 185 | 200 | -12.5 | difference |
+| group action | one-norm 180 against 190 | 200 | -17.5 | difference |
+| group action | one-norm 180 against 200 | 200 | -18.5 | difference |
+| group action | one-norm 180 against 220 | 200 | -46.4 | difference |
+
+The last block is the one to read. Two keys, each fixed and used for every
+measurement in its class, are separated from two hundred timings once their
+one-norms differ by five out of a possible 370. A difference of two sits at
+the threshold.
+
+The accept against reject row is a control rather than a finding. The
+rejection path is about 900 nanoseconds faster because it returns before
+generating the keystream, and which of the two happened is what the protocol
+tells the peer in its next message anyway. Its value here is that it shows
+the test finding a difference that is really there, which is what makes the
+two rows above it worth believing.
+
+One methodological point. The standard fixed against random test, the fifth
+row, is a weak instrument for a group action: it compares means, and a fixed
+key drawn at random has a typical one-norm, so its mean sits near the mean of
+the random class. What separates the two classes is the spread, which is why
+the variance ratio is close to seven while t is only 11.3. Assess a group
+action with pairs of fixed keys, not only with the usual fixed against random
+pair.
+
 ## Other things a deployment would have to fix
 
 Secrets are not erased. `mcsi_ctx` and `mcsi_state` hold the static secret,
@@ -133,7 +184,9 @@ a claim about it.
 
 ## What was checked and passed
 
-- 541 checks in the C test suite, `make test`.
+- 552 checks in the C test suite, `make test`, including messages that carry
+  a correct tag but an invalid curve, which is what a peer holding a valid
+  static key could send.
 - 283 field arithmetic values matched against an independent Python
   implementation, `make check`.
 - 57 checks in the Python test suite on both toy parameters and CSIDH-512.
@@ -145,3 +198,12 @@ a claim about it.
 - Every one-bit change to either protocol message is rejected, all 768
   positions of each, and every one-bit change to an AEAD ciphertext or tag is
   rejected, all 640 positions.
+- 200 000 random and mutated inputs through each wire facing path under the
+  sanitizers, `make fuzz`: no crash, no forgery accepted, and no random
+  Montgomery coefficient accepted by `csidh_validate` or `mcsi_peer_ctx`.
+- 99.7 percent line coverage of the library over the test suite and the
+  fuzzer, `make coverage`. The two lines never reached are the failure return
+  after thirty-two unsuccessful validation attempts and the branch that skips
+  a point already at infinity; no valid input can produce either.
+- Zero heap allocation and a peak stack of 7 680 bytes for a complete
+  session, `make memory`.

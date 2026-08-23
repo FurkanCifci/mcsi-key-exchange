@@ -6,6 +6,9 @@ This is the reference code for the key exchange described in
 > *MCSI: A Masked Commutative Supersingular Isogeny Key Exchange with Blinded
 > Ephemeral Keys.*
 
+Every number in Section 7 of that paper is produced by a target in this
+repository, and the raw output of each run is kept under `bench/results/`.
+
 Two implementations live here. `ref/mcsi_ref.py` is a slow readable one in
 Python that follows the paper line by line, and `src/` is a portable C one.
 They are checked against each other: the same known answer vectors come out
@@ -25,9 +28,24 @@ make kat        print the known answer vectors
 make bench      wall clock timings
 make opcount    field operation counts, which do not depend on the machine
 make leak       measure how far the running time follows the private key
+make tvla       Welch t-test for timing differences between two classes
+make fuzz       random and mutated bytes into everything on the wire
+make memory     object sizes, scratch space, stack and heap
+make coverage   line coverage of the library
 make sanitize   rebuild under the address and undefined behaviour sanitizers
 make ctcheck    look for secret dependent branches, needs valgrind
 ```
+
+Which target produces which table or figure of the paper:
+
+| paper | target |
+| --- | --- |
+| Table 3, operation counts | `make opcount` |
+| Table 4 and Figure 4, wall clock | `make bench` |
+| Section 7.4, memory | `make memory` |
+| Table 5, constant time audit | `make ctcheck` |
+| Table 6 and Figure 6, leakage assessment | `make tvla` |
+| Figure 5, timing against the key | `make leak` |
 
 `make check` is the one that matters. It runs the C test suite, compares the
 C field arithmetic against Python value by value, runs the Python test suite
@@ -36,7 +54,7 @@ known answer vectors.
 
 ```
 == C test suite ==
-541 checks, 0 failures
+552 checks, 0 failures
 == C field arithmetic against Python ==
 283 checks passed, 0 failed
 == Python test suite ==
@@ -44,6 +62,21 @@ known answer vectors.
 == known answer vectors, C against Python ==
 identical
 ```
+
+## What has been checked
+
+| check | result |
+| --- | --- |
+| C test suite | 552 checks, 0 failures |
+| C field arithmetic against Python | 283 values, 0 differences |
+| Python test suite, toy parameters and CSIDH-512 | 57 checks, 0 failures |
+| known answer vectors, C against Python | byte identical |
+| address and undefined behaviour sanitizers | clean |
+| gcc 13.3 and clang 18.1 with the strict warning set | no warnings |
+| fuzzing, 200 000 inputs per wire facing path | no crash, no forgery accepted |
+| line coverage of the library | 99.7 percent of 662 lines |
+| constant time audit of the field and symmetric layers | no secret dependent branch |
+| constant time audit of the group action | leaks the key, by construction |
 
 ## Layout
 
@@ -159,11 +192,12 @@ output is a fixed string. The session key is
 
 ## Do not deploy this
 
-The class group action here is not constant time, and its running time
-follows the private key closely enough that one timing gives away about a bit
-about it. Secrets are not erased from memory. `SECURITY.md` gives the audit,
-the measurements behind it and the list of everything else a deployment would
-have to deal with.
+The class group action here is not constant time. One timing of one
+evaluation gives away about a bit about the one-norm of the private key, and
+two hundred timings separate two keys whose one-norms differ by five out of a
+possible 370. Secrets are not erased from memory. `SECURITY.md` gives the
+audit, the measurements behind it and the list of everything else a deployment
+would have to deal with.
 
 ## Licence
 

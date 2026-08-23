@@ -1,0 +1,24 @@
+MCSI-512, timing leakage assessment (Welch t-test, two classes)
+A difference is reported when |t| over all the samples exceeds
+4.5, the usual criterion.  The column t(90%) repeats the test on
+the fastest nine tenths of each class and is printed only as a
+robustness check; on a shared machine it moves to either side of
+the threshold between runs, so no verdict rests on it.
+Class A is the fixed input, class B the varying one.
+
+AEAD encrypt, fixed vs random key    n=200000   d(mean)        -4.4  d(median)        +0.0 ns  t     0.77   t(90%)     2.31   varB/varA    0.65   none detected
+AEAD decrypt, fixed vs random key    n=200000   d(mean)        -0.2  d(median)        +0.0 ns  t     0.06   t(90%)     1.49   varB/varA    0.86   none detected
+AEAD decrypt, accept vs reject       n=200000   d(mean)      -960.7  d(median)      -904.0 ns  t   249.02   t(90%) 10421.95   varB/varA    0.81   DIFFERENCE
+Validate, two valid public keys      n=400      d(mean)    +12471.3  d(median)    -34722.0 ns  t    -0.12   t(90%)     0.32   varB/varA    1.33   none detected
+group action, fixed vs random key    n=400      d(mean)  -4818677.8  d(median)  -4104399.0 ns  t    11.30   t(90%)    16.75   varB/varA    6.97   DIFFERENCE
+
+  group action, two fixed keys, one-norms 180 and 180 + delta
+  same key in both classes           n=200      d(mean)   +337069.2  d(median)   +114846.0 ns  t    -1.44   t(90%)    -1.35   varB/varA    1.46   none detected
+  one-norm 180 vs 180                n=200      d(mean)   +322549.7  d(median)   +404581.0 ns  t    -0.80   t(90%)    -2.35   varB/varA    0.80   none detected
+  one-norm 180 vs 182                n=200      d(mean)  +1730677.2  d(median)  +1959451.0 ns  t    -4.14   t(90%)    -9.63   varB/varA    0.94   none detected
+  one-norm 180 vs 185                n=200      d(mean)  +3478171.1  d(median)  +3237945.0 ns  t   -12.51   t(90%)   -18.16   varB/varA    1.49   DIFFERENCE
+  one-norm 180 vs 190                n=200      d(mean)  +5887381.7  d(median)  +5075167.0 ns  t   -17.52   t(90%)   -31.44   varB/varA    4.65   DIFFERENCE
+  one-norm 180 vs 200                n=200      d(mean)  +8203127.4  d(median)  +8303491.0 ns  t   -18.48   t(90%)   -28.48   varB/varA    0.73   DIFFERENCE
+  one-norm 180 vs 220                n=200      d(mean) +23465768.7  d(median) +23700441.0 ns  t   -46.37   t(90%)   -93.65   varB/varA    0.92   DIFFERENCE
+
+per-sample t curves written to bench/results/tvla.csv

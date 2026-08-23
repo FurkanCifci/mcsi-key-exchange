@@ -1,0 +1,12 @@
+MCSI fuzzer
+  seed  : 0x5eed1234abcd0001
+  fast  : 200000 iterations of the wire facing paths
+  slow  : 2000 iterations of validation and the group action
+
+public key decoding : 106107 accepted, 93893 rejected as out of range
+authenticated decryption : 200000 random ciphertexts, none accepted
+Resp and Fin : 200000 forged messages each, none accepted
+Validate : 2000 random coefficients, 2000 rejected, 0 accepted
+PeerCtx : 201 random static keys, none accepted
+
+no crashes, no accepted forgeries

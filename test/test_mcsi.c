@@ -82,6 +82,8 @@ static void test_u512(void)
     u512_set(&a, 1);
     ok(u512_bitlen(&a) == 1);
     ok(u512_bit(&a, 0) == 1 && u512_bit(&a, 1) == 0);
+    ok_msg(u512_bit(&a, 512) == 0, "a bit index past the top reads as zero");
+    ok_msg(u512_bit(&a, 100000) == 0, "so does a wildly out of range one");
 
     /* the largest single limb, doubled, must carry into limb one */
     u512_set(&a, 0xffffffffffffffffULL);
@@ -640,6 +642,118 @@ static void test_protocol(void)
     ok_msg(!leaks, "the first message does not contain a static public key");
 }
 
+/* A peer that holds a valid static key can still put whatever it likes inside
+ * the encrypted first message, because it knows the masking key.  The defence
+ * against that is the validation of the decrypted element, and this is the
+ * test of it.  The messages here are built the way the library builds them,
+ * so they carry a correct tag and get past the authentication. */
+static void test_malicious_peer(void)
+{
+    section("a peer with a valid static key that cheats");
+
+    static const uint8_t LBL[] = { 'M', 'C', 'S', 'I', '-', 'v', '1' };
+    const size_t LBL_LEN = sizeof LBL;
+
+    mcsi_keypair A, B;
+    mcsi_keygen(&A);
+    mcsi_keygen(&B);
+    mcsi_ctx ca, cb;
+    ok(mcsi_peer_ctx(&ca, &A, &B.pk));
+    ok(mcsi_peer_ctx(&cb, &B, &A.pk));
+
+    uint8_t r[MCSI_NONCE_LEN];
+    for (size_t i = 0; i < sizeof r; i++) r[i] = (uint8_t)(0xa0 + i);
+
+    uint8_t ad[64 + 2 * FP_BYTES + MCSI_MSG_BYTES];
+    uint8_t m1[MCSI_MSG_BYTES], m2[MCSI_MSG_BYTES];
+    uint8_t key[MCSI_SESSION_KEY_BYTES];
+
+    /* --- first flow: A sends a curve that is not supersingular --- */
+    {
+        size_t n = 0;
+        memcpy(ad + n, LBL, LBL_LEN);                     n += LBL_LEN;
+        csidh_public_enc(ad + n, &A.pk);                  n += FP_BYTES;
+        csidh_public_enc(ad + n, &B.pk);                  n += FP_BYTES;
+        memcpy(ad + n, r, MCSI_NONCE_LEN);                n += MCSI_NONCE_LEN;
+
+        uint8_t pt[FP_BYTES];
+        fp bad;
+        rand_fp(&bad);
+        fp_enc(pt, &bad);
+        memcpy(m1, r, MCSI_NONCE_LEN);
+        mcsi_aead_encrypt(m1 + MCSI_NONCE_LEN, ca.k_out, r, ad, n, pt, FP_BYTES);
+        ok_msg(!mcsi_resp(&cb, m1, key, m2),
+               "Resp refuses an authenticated but invalid curve");
+    }
+
+    /* --- first flow: A sends 64 bytes that are not a field element --- */
+    {
+        size_t n = 0;
+        memcpy(ad + n, LBL, LBL_LEN);                     n += LBL_LEN;
+        csidh_public_enc(ad + n, &A.pk);                  n += FP_BYTES;
+        csidh_public_enc(ad + n, &B.pk);                  n += FP_BYTES;
+        memcpy(ad + n, r, MCSI_NONCE_LEN);                n += MCSI_NONCE_LEN;
+
+        uint8_t pt[FP_BYTES];
+        memset(pt, 0xff, sizeof pt);                      /* larger than p */
+        memcpy(m1, r, MCSI_NONCE_LEN);
+        mcsi_aead_encrypt(m1 + MCSI_NONCE_LEN, ca.k_out, r, ad, n, pt, FP_BYTES);
+        ok_msg(!mcsi_resp(&cb, m1, key, m2),
+               "Resp refuses a value that is not below p");
+    }
+
+    /* --- second flow: B answers with a curve that is not supersingular --- */
+    mcsi_state st;
+    mcsi_init(&ca, &st, m1);
+    {
+        size_t n = 0;
+        memcpy(ad + n, LBL, LBL_LEN);                     n += LBL_LEN;
+        csidh_public_enc(ad + n, &B.pk);                  n += FP_BYTES;
+        csidh_public_enc(ad + n, &A.pk);                  n += FP_BYTES;
+        memcpy(ad + n, r, MCSI_NONCE_LEN);                n += MCSI_NONCE_LEN;
+        memcpy(ad + n, m1, MCSI_MSG_BYTES);               n += MCSI_MSG_BYTES;
+
+        uint8_t pt[FP_BYTES];
+        fp bad;
+        rand_fp(&bad);
+        fp_enc(pt, &bad);
+        memcpy(m2, r, MCSI_NONCE_LEN);
+        mcsi_aead_encrypt(m2 + MCSI_NONCE_LEN, cb.k_out, r, ad, n, pt, FP_BYTES);
+        ok_msg(!mcsi_fin(&ca, &st, m2, key),
+               "Fin refuses an authenticated but invalid curve");
+    }
+
+    /* --- second flow: B answers with a value at or above p --- */
+    {
+        size_t n = 0;
+        memcpy(ad + n, LBL, LBL_LEN);                     n += LBL_LEN;
+        csidh_public_enc(ad + n, &B.pk);                  n += FP_BYTES;
+        csidh_public_enc(ad + n, &A.pk);                  n += FP_BYTES;
+        memcpy(ad + n, r, MCSI_NONCE_LEN);                n += MCSI_NONCE_LEN;
+        memcpy(ad + n, m1, MCSI_MSG_BYTES);               n += MCSI_MSG_BYTES;
+
+        uint8_t pt[FP_BYTES];
+        for (size_t i = 0; i < FP_LIMBS; i++)
+            for (size_t j = 0; j < 8; j++)
+                pt[FP_BYTES - 1 - (8 * i + j)] = (uint8_t)(FP_P[i] >> (8 * j));
+        memcpy(m2, r, MCSI_NONCE_LEN);
+        mcsi_aead_encrypt(m2 + MCSI_NONCE_LEN, cb.k_out, r, ad, n, pt, FP_BYTES);
+        ok_msg(!mcsi_fin(&ca, &st, m2, key),
+               "Fin refuses the encoding of p itself");
+    }
+
+    /* --- and an honest run still works after all that --- */
+    {
+        uint8_t ka[MCSI_SESSION_KEY_BYTES], kb[MCSI_SESSION_KEY_BYTES];
+        mcsi_state s2;
+        uint8_t x1[MCSI_MSG_BYTES], x2[MCSI_MSG_BYTES];
+        mcsi_init(&ca, &s2, x1);
+        ok(mcsi_resp(&cb, x1, kb, x2));
+        ok(mcsi_fin(&ca, &s2, x2, ka));
+        ok_msg(memcmp(ka, kb, sizeof ka) == 0, "the honest run still agrees");
+    }
+}
+
 static void test_kat(void)
 {
     section("known answer vector");
@@ -725,6 +839,7 @@ int main(void)
     test_action();
     test_keygen_distribution();
     test_protocol();
+    test_malicious_peer();
     test_kat();
     printf("\n%d checks, %d failures\n", checks, failures);
     return failures != 0;

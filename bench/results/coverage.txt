@@ -1,0 +1,16 @@
+line coverage of the library, gcov, from the C test suite plus the fuzzer
+
+
+src/aead.c 100.00% of 48
+src/csidh.c 98.98% of 98
+src/fp.c 100.00% of 130
+src/mcsi.c 100.00% of 110
+src/mont.c 99.17% of 121
+src/rng.c 100.00% of 24
+src/sha256.c 100.00% of 72
+src/u512.c 100.00% of 59
+TOTAL 99.70% of 662
+
+the two lines never reached:
+  src/csidh.c 171:    #####:  170:    return 0;
+  src/mont.c 160:    #####:  159:            continue;

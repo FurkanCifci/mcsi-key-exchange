@@ -1,0 +1,49 @@
+cc -O2 -std=c11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Wsign-conversion -Wstrict-prototypes -Wmissing-prototypes -Wcast-qual -Iinclude bench/memory.c build/libmcsi.a -o build/memory 
+cc -O2 -std=c11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Wsign-conversion -Wstrict-prototypes -Wmissing-prototypes -Wcast-qual -Iinclude -g bench/onesession.c build/libmcsi.a -o build/onesession 
+./build/memory
+MCSI-512, memory
+
+objects a party keeps, in bytes
+  private key (74 exponents)                     74
+  public key (one field element)                 64
+  key pair                                      144
+  cached context, one per peer                  304
+  session state, one per session in flight      170
+  protocol message on the wire                   96
+  session key                                    32
+
+working memory of one evaluation of the action, in bytes
+  kernel multiples, MONT_MAX_S points         37504
+  prefix products                             18816
+  suffix products                             18816
+  total scratch of the isogeny routine        75136
+  (the largest degree is 587, so s = 293)
+
+process peak resident set, in kilobytes
+  after start up                               2448
+  after two key generations                    2448
+  after both peer contexts                     2448
+  after twenty complete sessions               2448
+  (that figure includes the C library and the program itself)
+
+the two numbers that matter are not printed by this program,
+because they come from the object files and from valgrind:
+  size build/*.o                     code and static data
+  valgrind --tool=massif --stacks=yes ./build/onesession
+                                     heap and stack of a session
+
+code and static data, from the object files:
+     text	   data	    bss	    dec	    hex	filename
+     1692	      0	      0	   1692	    69c	build/aead.o
+     8033	      0	      0	   8033	   1f61	build/csidh.o
+     3579	      0	      0	   3579	    dfb	build/fp.o
+     3871	      0	      0	   3871	    f1f	build/mcsi.o
+     4128	      0	  75136	  79264	  135a0	build/mont.o
+      679	      0	     68	    747	    2eb	build/rng.o
+     2901	      0	      0	   2901	    b55	build/sha256.o
+     1014	      0	      0	   1014	    3f6	build/u512.o
+
+heap and stack of one complete session, from massif:
+  peak heap         0 bytes
+  peak stack     7680 bytes
+  peak total     7680 bytes

@@ -15,4 +15,9 @@ wall clock numbers and the same operation counts.
 | `leak.csv` | `make leak` |
 | `leak-summary.txt` | `python3 tools/analyse_leak.py bench/results/leak.csv` |
 | `ctcheck.txt` | `make ctcheck` |
+| `tvla.txt` | `make tvla` |
+| `tvla.csv` | `make tvla`, the t statistic against the sample count |
+| `fuzz.txt` | `make fuzz` |
+| `coverage.txt` | `make coverage` |
+| `memory.txt` | `make memory` |
 | `kat.txt` | `make kat` |
