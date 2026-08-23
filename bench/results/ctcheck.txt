@@ -1,0 +1,66 @@
+cc -std=c11 -O1 -g -DMCSI_CT_AUDIT -Iinclude test/ct_check.c src/aead.c src/csidh.c src/fp.c src/mcsi.c src/mont.c src/rng.c src/sha256.c src/u512.c -o build/ct_check 
+== field ==
+field done, r[0] = d75d138efa610e23
+inv done, r[0] = 9fb073d59e618ded
+legendre done, s = 0
+== symmetric ==
+symmetric done, ok = 1, ct[0] = 88
+== ladder ==
+==9528== Conditional jump or move depends on uninitialised value(s)
+==9528==    at 0x10D49A: u512_bitlen (u512.c:43)
+==9528==    by 0x10C1CA: ladder (mont.c:50)
+==9528==    by 0x10C4D0: mont_xmul (mont.c:81)
+==9528==    by 0x1096F7: audit_ladder (ct_check.c:84)
+==9528==    by 0x109888: main (ct_check.c:115)
+==9528== 
+==9528== Conditional jump or move depends on uninitialised value(s)
+==9528==    at 0x10D4A2: u512_bitlen (u512.c:46)
+==9528==    by 0x10C1CA: ladder (mont.c:50)
+==9528==    by 0x10C4D0: mont_xmul (mont.c:81)
+==9528==    by 0x1096F7: audit_ladder (ct_check.c:84)
+==9528==    by 0x109888: main (ct_check.c:115)
+==9528== 
+==9528== Conditional jump or move depends on uninitialised value(s)
+==9528==    at 0x10C1CE: ladder (mont.c:51)
+==9528==    by 0x10C4D0: mont_xmul (mont.c:81)
+==9528==    by 0x1096F7: audit_ladder (ct_check.c:84)
+==9528==    by 0x109888: main (ct_check.c:115)
+==9528== 
+==9528== Conditional jump or move depends on uninitialised value(s)
+==9528==    at 0x10D412: u512_bit (u512.c:18)
+==9528==    by 0x10C286: ladder (mont.c:62)
+==9528==    by 0x10C4D0: mont_xmul (mont.c:81)
+==9528==    by 0x1096F7: audit_ladder (ct_check.c:84)
+==9528==    by 0x109888: main (ct_check.c:115)
+==9528== 
+==9528== Use of uninitialised value of size 8
+==9528==    at 0x10D41B: u512_bit (u512.c:20)
+==9528==    by 0x10C286: ladder (mont.c:62)
+==9528==    by 0x10C4D0: mont_xmul (mont.c:81)
+==9528==    by 0x1096F7: audit_ladder (ct_check.c:84)
+==9528==    by 0x109888: main (ct_check.c:115)
+==9528== 
+==9528== Conditional jump or move depends on uninitialised value(s)
+==9528==    at 0x10C3E9: ladder (mont.c:61)
+==9528==    by 0x10C4D0: mont_xmul (mont.c:81)
+==9528==    by 0x1096F7: audit_ladder (ct_check.c:84)
+==9528==    by 0x109888: main (ct_check.c:115)
+==9528== 
+ladder done, X[0] = 82f069c536f07254
+== action ==
+==9529== Conditional jump or move depends on uninitialised value(s)
+==9529==    at 0x10A4E3: csidh_action (csidh.c:69)
+==9529==    by 0x109C49: audit_action (ct_check.c:30)
+==9529==    by 0x109C49: main (ct_check.c:117)
+==9529== 
+==9529== Conditional jump or move depends on uninitialised value(s)
+==9529==    at 0x10A4B6: csidh_action (csidh.c:81)
+==9529==    by 0x109C49: audit_action (ct_check.c:30)
+==9529==    by 0x109C49: main (ct_check.c:117)
+==9529== 
+==9529== Conditional jump or move depends on uninitialised value(s)
+==9529==    at 0x10A4C3: csidh_action (csidh.c:82)
+==9529==    by 0x109C49: audit_action (ct_check.c:30)
+==9529==    by 0x109C49: main (ct_check.c:117)
+==9529== 
+action done, A[0] = 870de6eb8b396d25

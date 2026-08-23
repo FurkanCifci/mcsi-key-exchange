@@ -1,0 +1,25 @@
+MCSI-512 reference implementation, wall clock timing
+  compiler : gcc 13.3.0
+  flags    : -O2 -std=c11
+  samples  : 41 per operation
+
+field and curve primitives
+fp_mul                         n=41    median      0.18 us  q1      0.17  q3      0.19  min      0.17  max      0.21
+fp_sq                          n=41    median      0.17 us  q1      0.17  q3      0.18  min      0.17  max      0.21
+fp_inv (p-2 power)             n=41    median    136.47 us  q1    134.27  q3    138.68  min    133.02  max    160.01
+fp_issquare (Legendre)         n=41    median    135.61 us  q1    134.99  q3    137.16  min    133.41  max    143.07
+mont_xmul (512-bit ladder)     n=41    median      1.16 ms  q1      1.14  q3      1.18  min      1.13  max      1.38
+mont_isogeny ell=3             n=41    median      3.32 us  q1      3.31  q3      3.34  min      3.30  max      3.45
+mont_isogeny ell=587           n=41    median    848.87 us  q1    841.09  q3    872.58  min    836.85  max    968.86
+
+protocol
+keygen (1 group action)        n=41    median    129.98 ms  q1    121.39  q3    133.78  min    102.14  max    153.19
+validate                       n=41    median     53.02 ms  q1     52.43  q3     53.93  min     51.36  max     55.95
+peer_ctx (once per peer)       n=41    median    196.27 ms  q1    194.50  q3    199.57  min    190.32  max    205.71
+Init                           n=41    median    127.48 ms  q1    119.42  q3    133.78  min    101.82  max    156.11
+Resp                           n=41    median    557.46 ms  q1    536.87  q3    585.88  min    487.02  max    632.57
+Fin                            n=41    median    444.61 ms  q1    435.25  q3    461.48  min    380.96  max    504.10
+session, both parties          n=41    median   1131.66 ms  q1   1100.33  q3   1159.72  min   1027.82  max   1256.77
+AEAD encrypt, 64-byte body     n=41    median      4.24 us  q1      4.19  q3      4.32  min      4.06  max      4.60
+
+sizes: public key 64 bytes, protocol message 96 bytes, two messages 192 bytes

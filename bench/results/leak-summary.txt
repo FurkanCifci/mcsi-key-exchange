@@ -1,0 +1,17 @@
+keys whose exponents all have the same magnitude
+ one-norm  median ms      min      max
+        0       0.13     0.13     0.13
+       74      52.17    49.81    54.60
+      148     102.81   100.43   107.89
+      222     155.09   151.69   159.50
+      296     204.56   200.46   210.88
+      370     255.56   251.24   258.63
+
+keys as keygen draws them, n = 200
+  one-norm       mean  201.14   sd  13.84   (theory 13.77)
+  time           median  123.94 ms   range 100.9 to 153.4
+  Pearson  r      0.904
+  Spearman r      0.901
+  fit            ms = -12.75 + 0.6823 * one-norm
+  residual sd    4.47 ms, that is 6.56 steps
+  one timing narrows the one-norm from sd 13.77 to sd 6.56, about 1.07 bits

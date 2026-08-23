@@ -1,0 +1,25 @@
+MCSI-512 reference implementation, wall clock timing
+  compiler : gcc 13.3.0
+  flags    : -O3 -march=native -std=c11
+  samples  : 41 per operation
+
+field and curve primitives
+fp_mul                         n=41    median      0.16 us  q1      0.16  q3      0.17  min      0.16  max      0.19
+fp_sq                          n=41    median      0.16 us  q1      0.16  q3      0.16  min      0.16  max      0.19
+fp_inv (p-2 power)             n=41    median    126.12 us  q1    125.73  q3    127.39  min    124.95  max    143.59
+fp_issquare (Legendre)         n=41    median    126.31 us  q1    125.52  q3    128.32  min    125.14  max    138.39
+mont_xmul (512-bit ladder)     n=41    median      1.10 ms  q1      1.09  q3      1.10  min      1.09  max      1.11
+mont_isogeny ell=3             n=41    median      3.21 us  q1      3.20  q3      3.23  min      3.19  max      3.61
+mont_isogeny ell=587           n=41    median    819.24 us  q1    814.07  q3    826.32  min    808.24  max    870.58
+
+protocol
+keygen (1 group action)        n=41    median    121.36 ms  q1    115.93  q3    131.08  min    104.20  max    157.58
+validate                       n=41    median     49.47 ms  q1     48.66  q3     51.18  min     47.90  max     53.38
+peer_ctx (once per peer)       n=41    median    171.85 ms  q1    168.82  q3    173.36  min    163.30  max    187.02
+Init                           n=41    median    126.08 ms  q1    118.18  q3    132.21  min    101.11  max    151.25
+Resp                           n=41    median    542.62 ms  q1    514.94  q3    560.46  min    486.32  max    597.40
+Fin                            n=41    median    409.26 ms  q1    400.05  q3    420.39  min    382.30  max    463.10
+session, both parties          n=41    median   1075.88 ms  q1   1041.86  q3   1103.81  min    994.79  max   1186.73
+AEAD encrypt, 64-byte body     n=41    median      3.70 us  q1      3.69  q3      3.72  min      3.65  max      4.05
+
+sizes: public key 64 bytes, protocol message 96 bytes, two messages 192 bytes
